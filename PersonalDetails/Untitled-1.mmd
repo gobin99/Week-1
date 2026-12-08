@@ -1,0 +1,18 @@
+---
+id: 4cb10155-37d4-4966-b296-90a8e3d48829
+---
+flowchart TD
+    subgraph BUILD["Build time: dotnet build"]
+        direction TB
+        A["Source code<br/>Program.cs"] -->|"Roslyn compiler (csc)"| B["CIL / IL code<br/>+ Metadata + Manifest"]
+        B --> C["Assembly<br/>MyFirstApp.dll<br/>compiled output"]
+    end
+
+    subgraph RUN["Run time: dotnet run"]
+        direction TB
+        D["CLR loads the assembly"] -->|"JIT compilation"| E["Native machine code"]
+        E --> F["Executes on the CPU"]
+    end
+
+    C --> D
+    F --> G["Your program runs"]

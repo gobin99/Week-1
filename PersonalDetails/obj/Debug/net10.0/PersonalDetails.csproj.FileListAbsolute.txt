@@ -1,0 +1,14 @@
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.GeneratedMSBuildEditorConfig.editorconfig
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.AssemblyInfoInputs.cache
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.AssemblyInfo.cs
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.csproj.CoreCompileInputs.cache
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/bin/Debug/net10.0/PersonalDetails
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/bin/Debug/net10.0/PersonalDetails.deps.json
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/bin/Debug/net10.0/PersonalDetails.runtimeconfig.json
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/bin/Debug/net10.0/PersonalDetails.dll
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/bin/Debug/net10.0/PersonalDetails.pdb
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.dll
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/refint/PersonalDetails.dll
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.pdb
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/PersonalDetails.genruntimeconfig.cache
+/Users/krishnachhantyal/Desktop/c#/Week0/PersonalDetails/obj/Debug/net10.0/ref/PersonalDetails.dll
